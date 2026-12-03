@@ -1,3 +1,10 @@
+# SolarTrack – Sun Tracking Simulation
+
+☀️ An interactive solar panel sun-tracking simulation built using Python, Streamlit, Pandas, NumPy and Matplotlib.
+
+🚀 **Live Demo:** https://mynewapp-1.streamlit.app
+
+Explore solar tracking simulations, efficiency comparisons, energy generation estimates and environmental impact analysis.
 # SolarTrack - Sun Tracking Simulation
 
 A Streamlit-based solar panel sun-tracking simulation dashboard using Python, Pandas, Matplotlib and NumPy.
